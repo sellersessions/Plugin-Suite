@@ -1,0 +1,12 @@
+{
+  "name": "mindmap-suite",
+  "description": "Complete mind mapping toolkit - basic generator, interactive builder with feedback, and transcript/content extraction. Create hierarchical mind maps in Markdown, ASCII, or Mermaid formats.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Claude Code Projects"
+  },
+  "homepage": "https://github.com/yourusername/claude-code-plugins/tree/main/mindmap-suite",
+  "repository": "https://github.com/yourusername/claude-code-plugins",
+  "license": "MIT",
+  "keywords": ["mind-mapping", "planning", "brainstorming", "visualization", "organization"]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "aitmpl-bundle",
+  "description": "Strategic AITMPL agent bundle - 10 priority agents for MCP management, context optimization, and enhanced capabilities. Includes MCP Expert, Context Manager, Prompt Engineer, Task Decomposition Expert, Frontend Developer, Test Engineer, AI Engineer, Error Detective, Backend Architect, and TypeScript Pro.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Claude Code Projects"
+  },
+  "homepage": "https://github.com/yourusername/claude-code-plugins/tree/main/aitmpl-bundle",
+  "repository": "https://github.com/yourusername/claude-code-plugins",
+  "license": "MIT",
+  "keywords": ["aitmpl", "mcp-management", "context-optimization", "advanced-agents", "enterprise-suite"],
+  "source": "https://www.aitmpl.com/agents",
+  "installationGuide": "See README.md for installation via aitmpl.com",
+  "tier": "Enterprise"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "core-utilities",
+  "description": "Foundation agents for Claude Code projects - Master Log Updater, Doc Formatter, Timestamp Manager, Session Resume, and File Organizer. Essential utilities for session management, documentation, and project organization.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Claude Code Projects"
+  },
+  "homepage": "https://github.com/yourusername/claude-code-plugins/tree/main/core-utilities",
+  "repository": "https://github.com/yourusername/claude-code-plugins",
+  "license": "MIT",
+  "keywords": ["session-management", "documentation", "utilities", "organization", "foundation", "core-agents"]
+}
